@@ -3,7 +3,7 @@
 
 wip.
 
-this Github was created mainly for PonyTown, please read my 2 strawpages if you wanna get to know me
+this Github was created mainly for PonyTown, please read my strawpage if you want to get to know me
 
   <img src="https://visitor-badge.laobi.icu/badge?page_id=KurtaKurapika.visitor-badge&left_text=Spiders%20&left_color=%2552340fe&right_color=%257cabff&radius=10&height=30" alt="visitor badge"/>
 </p>
