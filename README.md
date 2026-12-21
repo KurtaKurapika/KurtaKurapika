@@ -5,7 +5,7 @@ wip.
 
 this Github was created mainly for PonyTown, please read my strawpage if you want to get to know me
 
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=KurtaKurapika.visitor-badge&left_text=Spiders%20&left_color=%2552340fe&right_color=%257cabff&radius=10&height=30" alt="visitor badge"/>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=KurtaKurapika.visitor-badge&left_text=Allies%20&left_color=%2552340fe&right_color=%257cabff&radius=10&height=30" alt="visitor badge"/>
 </p>
 
 
