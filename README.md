@@ -3,7 +3,8 @@
 
 wip.
 
-this Github was created mainly for PonyTown.. 
+this Github was created mainly for PonyTown.. <img width="150" height="20" alt="tumblr_pu3pg8ruvY1rxsp6io8_250" src="https://github.com/user-attachments/assets/c027a082-9ce2-4915-adc5-f7271c309b79" />
+
 
   <img src="https://visitor-badge.laobi.icu/badge?page_id=KurtaKurapika.visitor-badge&left_text=Allies%20&left_color=%2552340fe&right_color=%257cabff&radius=10&height=30" alt="visitor badge"/>
 </p>
